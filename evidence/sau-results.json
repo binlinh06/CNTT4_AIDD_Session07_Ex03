@@ -1,0 +1,72 @@
+[
+  {
+    "n": 1,
+    "pass": true,
+    "seen": "lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 2,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"Trùng lịch bận\"(14 ký tự)"
+  },
+  {
+    "n": 3,
+    "pass": true,
+    "seen": "hiện lỗi=\"Vui lòng nhập lý do hủy.\"; lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 4,
+    "pass": true,
+    "seen": "hiện lỗi=\"Vui lòng nhập lý do hủy.\"; lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 5,
+    "pass": true,
+    "seen": "hiện lỗi=\"Lý do hủy cần ít nhất 5 ký tự.\"; lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 6,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"Trùng\"(5 ký tự)"
+  },
+  {
+    "n": 7,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(200 ký tự)"
+  },
+  {
+    "n": 8,
+    "pass": true,
+    "seen": "hiện lỗi=\"Lý do hủy tối đa 200 ký tự.\"; lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 9,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"Trùng lịch\"(10 ký tự)"
+  },
+  {
+    "n": 10,
+    "pass": true,
+    "seen": "lỗi lần 1=\"Vui lòng nhập lý do hủy.\"; sau khi sửa lỗi=\"\"; lịch còn=false; reason=\"Đổi kế hoạch\""
+  },
+  {
+    "n": 11,
+    "pass": true,
+    "seen": "lỗi ở A=\"Vui lòng nhập lý do hủy.\"; lỗi sau khi mở B=\"\"; cả hai còn=true"
+  },
+  {
+    "n": 12,
+    "pass": true,
+    "seen": "status=400 body={\"error\":\"Vui lòng nhập lý do hủy.\"}; cancelled_at=null"
+  },
+  {
+    "n": 13,
+    "pass": true,
+    "seen": "status=400 body={\"error\":\"Lý do hủy tối đa 200 ký tự.\"}; cancelled_at=null"
+  },
+  {
+    "n": 14,
+    "pass": true,
+    "seen": "status=400 body={\"error\":\"Vui lòng nhập lý do hủy.\"}; cancelled_at=null"
+  }
+]

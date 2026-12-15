@@ -1,0 +1,72 @@
+[
+  {
+    "n": 1,
+    "pass": true,
+    "seen": "lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 2,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"Trùng lịch bận\"(14 ký tự)"
+  },
+  {
+    "n": 3,
+    "pass": false,
+    "seen": "hiện lỗi=\"Lý do hủy cần ít nhất 5 ký tự\"; lịch còn=true; cancelled_at=null; reason=null"
+  },
+  {
+    "n": 4,
+    "pass": false,
+    "seen": "hiện lỗi=\"\"; lịch còn=false; cancelled_at=2026-12-15T07:40:16.073Z; reason=\"      \""
+  },
+  {
+    "n": 5,
+    "pass": false,
+    "seen": "hiện lỗi=\"\"; lịch còn=false; cancelled_at=2026-12-15T07:40:16.755Z; reason=\"  abcd  \""
+  },
+  {
+    "n": 6,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"Trùng\"(5 ký tự)"
+  },
+  {
+    "n": 7,
+    "pass": true,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(200 ký tự)"
+  },
+  {
+    "n": 8,
+    "pass": false,
+    "seen": "hiện lỗi=\"\"; lịch còn=false; cancelled_at=2026-12-15T07:40:19.154Z; reason=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\""
+  },
+  {
+    "n": 9,
+    "pass": false,
+    "seen": "lịch còn=false; cancelled_at=có; reason=\"   Trùng lịch   \"(16 ký tự)"
+  },
+  {
+    "n": 10,
+    "pass": false,
+    "seen": "lỗi lần 1=\"Lý do hủy cần ít nhất 5 ký tự\"; sau khi sửa lỗi=\"\"; lịch còn=false; reason=\"Đổi kế hoạch\""
+  },
+  {
+    "n": 11,
+    "pass": true,
+    "seen": "lỗi ở A=\"Lý do hủy cần ít nhất 5 ký tự\"; lỗi sau khi mở B=\"\"; cả hai còn=true"
+  },
+  {
+    "n": 12,
+    "pass": false,
+    "seen": "status=200 body={\"ok\":true}; cancelled_at=2026-12-15T07:40:22.123Z"
+  },
+  {
+    "n": 13,
+    "pass": false,
+    "seen": "status=200 body={\"ok\":true}; cancelled_at=2026-12-15T07:40:22.135Z"
+  },
+  {
+    "n": 14,
+    "pass": false,
+    "seen": "status=200 body={\"ok\":true}; cancelled_at=2026-12-15T07:40:22.146Z"
+  }
+]
